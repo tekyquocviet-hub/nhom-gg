@@ -1,4 +1,4 @@
-nhóm-gg
+nhóm-gg 
 
 # Dự án Quản lý điểm sinh viên
 
@@ -15,5 +15,5 @@ Toàn bộ chương trình nằm trong file `du_an.py` với luồng thực thi 
 
 - `main()` (Hàm chính chạy chương trình)
   - `nhap_diem()` → Nhập danh sách sinh viên và điểm Toán, Lý, Hóa
-  - `tinh_diem_tb(toan, ly, hoa)` → Tính điểm trung bình và xếp loại học lực
-  - `in_bang_diem(danh_sach_sv)` → In bảng tổng kết điểm ra màn hình
+  - `tinh_diem_tb(toan, ly, hoa)` → Tính điểm trung bình và xếp loại học lực.
+  - `in_bang_diem(danh_sach_sv)` → In bảng tổng kết điểm ra màn hình.
