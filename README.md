@@ -18,13 +18,7 @@ Chương trình giúp nhập danh sách sinh viên kèm điểm số, tự độ
 
 
 
-\## 2. Sơ đồ gọi hàm
-
-\- `main()` (Hàm chính để chạy chương trình)
-
-&#x20; - `nhap\_diem()` -> Bạn A phụ trách (nhận tên và điểm)
-
-&#x20; - `tinh\_diem\_tb()` -> Bạn B phụ trách (tính điểm trung bình và xếp loại)
-
-&#x20; - `in\_bang\_diem()` -> Bạn C phụ trách (hiển thị kết quả ra màn hình)
-
+## 2. Sơ đồ gọi hàm
+- `main()` (Hàm chính chạy chương trình)
+  - `nhap_diem()` -> Người 1 phụ trách (file `nhap_diem.py`)
+  - `tinh_diem_tb()` & `in_bang_diem()` -> Người 2 phụ trách (file `xu_ly_va_in.py`)
